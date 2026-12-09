@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>اپی‌ژنتیک و خاموشی ژن (RNAi)</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f5f7fb;color:#222;line-height:1.9}
+header{background:linear-gradient(135deg,#1e3a8a,#0f766e);color:#fff;padding:40px 16px 32px;text-align:center}
+header h1{margin:0 0 10px;font-size:26px}
+header .subtitle{font-size:15px;opacity:.95;margin:0 0 12px}
+header .authors{display:inline-block;background:rgba(255,255,255,.15);padding:8px 16px;border-radius:20px;font-size:14px;margin-top:6px}
+.container{max-width:900px;margin:0 auto;padding:26px 16px}
+.toc{background:#fff;padding:16px 20px;border-radius:12px;margin-bottom:22px;box-shadow:0 2px 8px rgba(0,0,0,.06);border-right:4px solid #1e3a8a}
+.toc h2{margin:0 0 10px;font-size:16px;color:#1e3a8a}
+.toc ul{margin:0;padding-right:20px}
+.toc a{color:#0f766e;text-decoration:none;font-size:14px}
+.toc a:hover{text-decoration:underline}
+section{background:#fff;padding:20px 22px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px}
+section h2{margin:0 0 14px;font-size:18px;color:#1e3a8a;border-bottom:2px solid #e5e7eb;padding-bottom:8px}
+section h3{margin:16px 0 8px;font-size:15px;color:#0f766e}
+section ul{margin:0;padding-right:22px}
+section li{margin-bottom:8px;font-size:14.5px}
+section p{margin:8px 0;font-size:14.5px}
+.callout{background:#f0fdfa;border-right:4px solid #0f766e;padding:14px 18px;border-radius:8px;font-size:14.5px;margin-top:12px}
+.divider{text-align:center;margin:34px 0 22px;color:#1e3a8a;font-size:20px;font-weight:bold}
+.divider::before,.divider::after{content:"—";color:#cbd5e1;margin:0 12px}
+.search-box{width:100%;padding:13px 15px;border:1px solid #d1d5db;border-radius:10px;font-size:15px;margin-bottom:18px;outline:none}
+.search-box:focus{border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.15)}
+.article-list{display:grid;gap:14px}
+.article-card{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 2px 8px rgba(0,0,0,.06);transition:.2s;border-right:4px solid #0f766e}
+.article-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.10)}
+.ref-num{display:inline-block;background:#0f766e;color:#fff;font-size:12px;padding:2px 9px;border-radius:20px;margin-bottom:8px}
+.article-card a{text-decoration:none;color:#1e3a8a;font-size:15.5px;font-weight:bold;display:block}
+.article-card a:hover{text-decoration:underline}
+.article-card p{margin:8px 0 0;color:#555;font-size:13px;direction:ltr;text-align:left;font-family:"Courier New",monospace}
+.empty{text-align:center;color:#777;padding:30px;background:#fff;border-radius:12px}
+footer{text-align:center;color:#777;font-size:13px;padding:26px 16px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>اپی‌ژنتیک و خاموشی ژن (RNAi)</h1>
+<p class="subtitle">چگونگی خاموش و روشن کردن ژن‌ها؛ نقش RNAهای مداخله‌گر</p>
+<div class="authors">فاطمه افتخاری‌زاده &nbsp;|&nbsp; نیما امن‌پور &nbsp;|&nbsp; زهرا تکاپو</div>
+</header>
+
+<main class="container">
+
+<div class="toc">
+<h2>فهرست مطالب</h2>
+<ul>
+<li><a href="#s4">۴. مسیر اول: خاموشی پس‌رونویسی (در سیتوپلاسم)</a></li>
+<li><a href="#s5">۵. مسیر دوم: خاموش و روشن کردن ژن در هسته</a></li>
+<li><a href="#s6">۶. حافظه اپی‌ژنتیک و وراثت</a></li>
+<li><a href="#s7">۷. کاربردهای درمانی و چالش‌ها</a></li>
+<li><a href="#conclusion">نتیجه‌گیری</a></li>
+<li><a href="#references">منابع و مراجع</a></li>
+</ul>
+</div>
+
+<section id="s4">
+<h2>۴. مسیر اول: خاموشی پس‌رونویسی (در سیتوپلاسم)</h2>
+<h3>شکل ۱ — مسیرهای siRNA و miRNA</h3>
+<ul>
+<li>آنزیم <strong>Dicer</strong> قطعه‌های حدود ۲۲ نوکلئوتیدی از RNA دورشته‌ای می‌بُرد؛ یک رشته «راهنما» وارد کمپلکس <strong>RISC</strong> (با پروتئین <strong>Argonaute</strong>) می‌شود و مکمل خودش را پیدا می‌کند.</li>
+<li><strong>جفت‌شدن کامل</strong> → برش mRNA.</li>
+<li><strong>جفت‌شدن ناقص</strong> → مهار ترجمه یا ناپایداری mRNA.</li>
+</ul>
+</section>
+
+<section id="s5">
+<h2>۵. مسیر دوم: خاموش و روشن کردن ژن در هسته</h2>
+<h3>سیگنال TGS (خاموشی رونویسی): ژن خاموش (OFF)</h3>
+<ul>
+<li><strong>HMT</strong>: نشانه‌گذاری هیستونی با <strong>H3K9me3</strong> و <strong>H3K27me3</strong> به‌همراه <strong>متیلاسیون DNA (CH3)</strong>.</li>
+<li>RNAهای کوچک با اتصال به کمپلکس‌های هسته‌ای، هیستون‌متیل‌ترانسفرازها را به ناحیه هدف هدایت می‌کنند و کروماتین فشرده می‌شود.</li>
+<li>نتیجه: خاموشی پایدار رونویسی ژن هدف.</li>
+</ul>
+<div class="callout">
+در هسته، RNAهای کوچک می‌توانند هم خاموشی (TGS) و هم فعال‌سازی رونویسی (TGA) را القا کنند؛ بسته به وضعیت پروموتر و نشانه‌های کروماتین.
+</div>
+</section>
+
+<section id="s6">
+<h2>۶. حافظه اپی‌ژنتیک و وراثت</h2>
+<ul>
+<li><strong>مخمر S. pombe</strong> — کمپلکس <strong>RITS</strong> (Ago1 به‌همراه H3K9me) هتروکروماتین ایجاد می‌کند؛ RNA کوچک و نشانه‌های هیستونی یکدیگر را تقویت می‌کنند.</li>
+<li><strong>گیاه آرابیدوپسیس</strong> — RNAهای ۲۴ نوکلئوتیدی با AGO4، متیلاسیون DNA را هدایت می‌کنند.</li>
+<li><strong>کرم C. elegans</strong> — نشانه‌گذاری ناشی از RNA دورشته‌ای دست‌کم دو نسل باقی می‌ماند.</li>
+<li><strong>موش</strong> — RNAهای کوچک، متیلاسیون DNA ترانسپوزون‌ها را هدایت می‌کنند.</li>
+</ul>
+</section>
+
+<section id="s7">
+<h2>۷. کاربردهای درمانی و چالش‌ها</h2>
+<ul>
+<li><strong>ایده</strong>: داروهای مبتنی بر RNA که وضعیت اپی‌ژنتیک ژن هدف را تغییر دهند.</li>
+<li>در موش: RNA فعال‌کننده <strong>CDKN1A</strong> و <strong>CDH1</strong> رشد تومور را کم کرد؛ shRNA علیه HIV-1 تکثیر ویروس را مهار کرد.</li>
+<li><strong>چالش‌ها</strong>:
+<ul>
+<li>اثرات خارج از هدف ممکن است با اثر واقعی اشتباه شود.</li>
+<li>نقش Ago1 در برابر Ago2 محل بحث است.</li>
+<li>اثر RNA به وضعیت پروموتر بستگی دارد (گاهی سرکوب، گاهی فعال‌سازی).</li>
+</ul>
+</li>
+</ul>
+</section>
+
+<section id="conclusion">
+<h2>نتیجه‌گیری</h2>
+<p>RNAهای کوچک مثل «راهنمای دقیق» عمل می‌کنند: در سیتوپلاسم، mRNA را برش می‌دهند یا ترجمه را مهار می‌کنند؛ و در هسته با تغییر ساختار کروماتین، ژن‌ها را خاموش یا روشن می‌کنند و حتی «حافظه» اپی‌ژنتیک می‌سازند.</p>
+</section>
+
+<div class="divider" id="references">منابع و مراجع</div>
+
+<input type="search" id="searchInput" class="search-box" placeholder="جستجو در عنوان، نویسنده یا مجله..." />
+<div id="articleList" class="article-list"></div>
+
+</main>
+
+<footer>پوستر: اپی‌ژنتیک و خاموشی ژن (RNAi) — منابع با لینک DOI</footer>
+
+<script>
+const articles=[
+{num:1,title:"Epigenetics and microRNAs",authors:"Sætrom P, Snøve O Jr, Rossi JJ.",journal:"Pediatr Res. 2007;61(5 Pt 2):17R-23R.",url:"https://doi.org/10.1203/pdr.0b013e318045760e"},
+{num:2,title:"Gene regulation by noncoding RNAs",authors:"Patil VS, Zhou R, Rana TM.",journal:"Crit Rev Biochem Mol Biol. 2014;49(1):16-32.",url:"https://doi.org/10.3109/10409238.2013.844092"},
+{num:3,title:"A nuclear perspective on RNAi pathways in metazoans",authors:"Cecere G, Grishok A.",journal:"Biochim Biophys Acta. 2014;1839(3):223-233.",url:"https://doi.org/10.1016/j.bbagrm.2013.11.009"},
+{num:4,title:"Potent and specific genetic interference by double-stranded RNA in Caenorhabditis elegans",authors:"Fire A, Xu S, Montgomery MK, Kostas SA, Driver SE, Mello CC.",journal:"Nature. 1998;391:806-811.",url:"https://doi.org/10.1038/35888"},
+{num:5,title:"RNA interference in the nucleus: roles for small RNAs in transcription, epigenetics and beyond",authors:"Castel SE, Martienssen RA.",journal:"Nat Rev Genet. 2013;14:100-112.",url:"https://doi.org/10.1038/nrg3355"},
+{num:6,title:"The varied roles of nuclear Argonaute-small RNA complexes and avenues for therapy",authors:"Ross JP, Kassir Z.",journal:"Mol Ther Nucleic Acids. 2014;3(10):e203.",url:"https://doi.org/10.1038/mtna.2014.54"},
+{num:7,title:"RNA-mediated epigenetic regulation of gene expression",authors:"Holoch D, Moazed D.",journal:"Nat Rev Genet. 2015;16(2):71-84.",url:"https://doi.org/10.1038/nrg3863"},
+{num:8,title:"Argonaute and the nuclear RNAs: new pathways for RNA-mediated control of gene expression",authors:"Gagnon KT, Corey DR.",journal:"Nucleic Acid Ther. 2012;22(1):3-16.",url:"https://doi.org/10.1089/nat.2011.0330"}
+];
+const articleList=document.getElementById("articleList");
+const searchInput=document.getElementById("searchInput");
+function renderArticles(list){
+articleList.innerHTML="";if(list.length===0){articleList.innerHTML='<div class="empty">مقاله‌ای پیدا نشد.</div>';return}
+list.forEach(a=>{
+const card=document.createElement("div");
+card.className="article-card";
+card.innerHTML='<span class="ref-num">رفرنس '+a.num+'</span><a href="'+a.url+'" target="_blank" rel="noopener noreferrer">'+a.title+'</a><p>'+a.authors+' '+a.journal+'</p>';
+articleList.appendChild(card);
+});
+}
+searchInput.addEventListener("input",()=>{
+const q=searchInput.value.trim().toLowerCase();
+const f=articles.filter(a=>a.title.toLowerCase().includes(q)||a.authors.toLowerCase().includes(q)||a.journal.toLowerCase().includes(q));
+renderArticles(f);
+});
+renderArticles(articles);
+</script>
+
+</body>
+</html>
